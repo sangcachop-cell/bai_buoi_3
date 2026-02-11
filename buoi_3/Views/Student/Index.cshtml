@@ -1,0 +1,42 @@
+﻿@model buoi_3.Models.Student
+
+@{
+    ViewData["Title"] = "Đăng ký chuyên ngành";
+}
+
+<h2>Đăng ký chuyên ngành</h2>
+
+<form asp-action="ShowKQ" asp-controller="Student" method="post">
+
+    <div>
+        MSSV:
+        <input asp-for="MSSV" />
+    </div>
+
+    <div>
+        Họ tên:
+        <input asp-for="HoTen" />
+    </div>
+
+    <div>
+        Điểm TB:
+        <input asp-for="DiemTB" />
+    </div>
+
+    <div>
+        Chuyên ngành:
+        <select asp-for="ChuyenNganh">
+            <option value="">-- Chọn --</option>
+            <option>CNTT</option>
+            <option>MARKETING</option>
+            <option>QTKT</option>
+            <option>LOGISTIC</option>
+            <option>QHCC</option>
+        </select>
+    </div>
+
+    <br />
+
+    <button type="submit">Đăng ký</button>
+
+</form>

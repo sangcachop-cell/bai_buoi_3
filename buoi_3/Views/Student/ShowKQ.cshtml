@@ -1,0 +1,19 @@
+﻿@model buoi_3.Models.Student
+
+@{
+    ViewData["Title"] = "Kết quả";
+}
+
+<h2>Kết quả đăng ký</h2>
+
+<p>
+    Cảm ơn bạn <b>@Model.MSSV</b> - <b>@Model.HoTen</b>
+    đã đăng ký chuyên ngành <b>@Model.ChuyenNganh</b>
+</p>
+
+<p>
+    Số lượng SV đã đăng ký ngành giống bạn là:
+    <b>@ViewBag.SoLuong</b>
+</p>
+
+<a asp-action="Index">Quay lại</a>
